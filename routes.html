@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Routes | BusSewa Nepal</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f6fb;
+}
+
+/* Navbar */
+
+nav{
+    background:#0f172a;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#ef4444;
+}
+
+.login-btn{
+    background:#ef4444;
+    color:white;
+    border:none;
+    padding:12px 28px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+.login-btn:hover{
+    background:#dc2626;
+}
+
+/* Header */
+
+.header{
+    text-align:center;
+    padding:70px 20px;
+}
+
+.header h1{
+    font-size:50px;
+    color:#1e293b;
+}
+
+.header p{
+    margin-top:15px;
+    color:gray;
+}
+
+/* Search */
+
+.search-box{
+    width:90%;
+    max-width:500px;
+    margin:auto;
+    margin-bottom:50px;
+}
+
+.search-box input{
+    width:100%;
+    padding:18px;
+    border:none;
+    outline:none;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+    font-size:16px;
+}
+
+/* Cards */
+
+.routes-container{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+    padding-bottom:80px;
+}
+
+.route-card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+    transition:.4s;
+}
+
+.route-card:hover{
+    transform:translateY(-10px);
+}
+
+.route-card h2{
+    color:#1e293b;
+    margin-bottom:15px;
+}
+
+.route-card p{
+    color:gray;
+    margin-bottom:10px;
+}
+
+.route-card button{
+    width:100%;
+    padding:15px;
+    border:none;
+    background:#ef4444;
+    color:white;
+    border-radius:12px;
+    margin-top:15px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.route-card button:hover{
+    background:#dc2626;
+}
+
+/* Footer */
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+    gap:20px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.header h1{
+    font-size:35px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+
+<div class="logo">
+🚌 BusSewa Nepal
+</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="routes.html">Routes</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+<button class="login-btn">
+Login
+</button>
+
+</nav>
+
+<section class="header">
+
+<h1>Available Routes</h1>
+<p>Book your journey across Nepal with ease.</p>
+
+</section>
+
+<div class="search-box">
+
+<input type="text" id="searchInput" placeholder="Search route...">
+
+</div>
+
+<div class="routes-container">
+
+<div class="route-card">
+<h2>🚌 Butwal → Kathmandu</h2>
+<p>Duration : 8-9 Hours</p>
+<p>Fare : Rs.1800</p>
+<button onclick="window.location.href='operators.php?route=Butwal-Kathmandu&fare=1800'">
+View Buses
+</button>
+</div>
+
+<div class="route-card">
+<h2>🚌 Kathmandu → Butwal</h2>
+<p>Duration : 8-9 Hours</p>
+<p>Fare : Rs.1800</p>
+<button onclick="window.location.href='operators.php?route=Kathmandu-Butwal&fare=1800'">
+View Buses
+</button>
+</div>
+
+<div class="route-card">
+<h2>🚌 Butwal → Pokhara</h2>
+<p>Duration : 5-6 Hours</p>
+<p>Fare : Rs.1200</p>
+<button onclick="window.location.href='operators.php?route=Butwal-Pokhara&fare=1200'">
+View Buses
+</button>
+</div>
+
+<div class="route-card">
+<h2>🚌 Pokhara → Butwal</h2>
+<p>Duration : 5-6 Hours</p>
+<p>Fare : Rs.1200</p>
+<button onclick="window.location.href='operators.php?route=Pokhara-Butwal&fare=1200'">
+View Buses
+</button>
+</div>
+
+<div class="route-card">
+<h2>🚌 Butwal → Chitwan</h2>
+<p>Duration : 4-5 Hours</p>
+<p>Fare : Rs.1000</p>
+<button onclick="window.location.href='operators.php?route=Butwal-Chitwan&fare=1000'">
+View Buses
+</button>
+</div>
+
+<div class="route-card">
+<h2>🚌 Chitwan → Butwal</h2>
+<p>Duration : 4-5 Hours</p>
+<p>Fare : Rs.1000</p>
+<button onclick="window.location.href='operators.php?route=Chitwan-Butwal&fare=1000'">
+View Buses
+</button>
+</div>
+
+<div class="route-card">
+<h2>🚌 Butwal → Nepalgunj</h2>
+<p>Duration : 5-6 Hours</p>
+<p>Fare : Rs.1400</p>
+<button onclick="window.location.href='operators.php?route=Butwal-Nepalgunj&fare=1400'">
+View Buses
+</button>
+</div>
+
+<div class="route-card">
+<h2>🚌 Nepalgunj → Butwal</h2>
+<p>Duration : 5-6 Hours</p>
+<p>Fare : Rs.1400</p>
+<button onclick="window.location.href='operators.php?route=Nepalgunj-Butwal&fare=1400'">
+View Buses
+</button>
+</div>
+
+<div class="route-card">
+<h2>🚌 Butwal → Mustang</h2>
+<p>Duration : 10-12 Hours</p>
+<p>Fare : Rs.2500</p>
+<button onclick="window.location.href='operators.php?route=Butwal-Mustang&fare=2500'">
+View Buses
+</button>
+</div>
+
+<div class="route-card">
+<h2>🚌 Mustang → Butwal</h2>
+<p>Duration : 10-12 Hours</p>
+<p>Fare : Rs.2500</p>
+<button onclick="window.location.href='operators.php?route=Mustang-Butwal&fare=2500'">
+View Buses
+</button>
+</div>
+
+<div class="route-card">
+<h2>🚌 Butwal → Arghakhanchi</h2>
+<p>Duration : 2-3 Hours</p>
+<p>Fare : Rs.700</p>
+<button onclick="window.location.href='operators.php?route=Butwal-Arghakhanchi&fare=700'">
+View Buses
+</button>
+</div>
+
+<div class="route-card">
+<h2>🚌 Arghakhanchi → Butwal</h2>
+<p>Duration : 2-3 Hours</p>
+<p>Fare : Rs.700</p>
+<button onclick="window.location.href='operators.php?route=Arghakhachi-Butwal&fare=700'">
+View Buses
+</button>
+</div>
+
+</div>
+
+<footer>
+© 2026 BusSewa Nepal | All Rights Reserved
+</footer>
+
+<script>
+
+const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("keyup",function(){
+
+let value = searchInput.value.toLowerCase();
+
+let cards = document.querySelectorAll(".route-card");
+
+cards.forEach(card=>{
+
+if(card.textContent.toLowerCase().includes(value)){
+card.style.display="block";
+}
+else{
+card.style.display="none";
+}
+
+});
+
+});
+
+
+
+</script>
+
+</body>
+</html>
+

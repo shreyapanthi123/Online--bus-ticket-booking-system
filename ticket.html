@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ticket | BusSewa Nepal</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f6fb;
+}
+
+nav{
+    background:#0f172a;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    gap:35px;
+    list-style:none;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:60px 20px;
+}
+
+.ticket{
+    width:100%;
+    max-width:700px;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.ticket h1{
+    text-align:center;
+    color:#1e293b;
+    margin-bottom:30px;
+}
+
+.ticket-info p{
+    margin-bottom:15px;
+    font-size:17px;
+}
+
+.status{
+    color:green;
+    font-weight:600;
+}
+
+.print-btn{
+    width:100%;
+    padding:15px;
+    background:#ef4444;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    margin-top:25px;
+}
+
+.print-btn:hover{
+    background:#dc2626;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+
+<div class="logo">
+🚌 BusSewa Nepal
+</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="routes.html">Routes</a></li>
+<li><a href="operators.html">Operators</a></li>
+<li><a href="offers.html">Offers</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+
+<div class="container">
+
+<div class="ticket">
+
+<h1>Booking Ticket</h1>
+
+<div class="ticket-info">
+
+<p><strong>Booking ID:</strong> BSN1025</p>
+
+<p><strong>Passenger Name:</strong> Shreya Panthi</p>
+
+<p><strong>Phone Number:</strong> 98XXXXXXXX</p>
+
+<p><strong>Route:</strong> Butwal → Kathmandu</p>
+
+<p><strong>Bus Name:</strong> Buddha Deluxe</p>
+
+<p><strong>Seat Number:</strong> 7</p>
+
+<p><strong>Travel Date:</strong> 15 June 2026</p>
+
+<p><strong>Total Fare:</strong> Rs. 1800</p>
+
+<p><strong>Payment Status:</strong>
+<span class="status">Paid ✅</span></p>
+
+</div>
+
+<button class="print-btn" onclick="window.print()">
+Print Ticket
+</button>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 BusSewa Nepal | All Rights Reserved
+</footer>
+
+</body>
+</html>
